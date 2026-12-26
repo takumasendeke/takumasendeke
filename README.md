@@ -24,10 +24,10 @@ I'm an Electrical and Computer Engineering student at the University of Cape Tow
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [**371 MHz Yagi–Uda antenna**](https://takumasendeke.github.io/#/engineer/project-yagi-array) | Five-element directional antenna, modelled first as ideal wires and then with its hardboard boom, and retuned to bring the simulated S11 minimum to about −22 dB within 2 MHz of the target. | Altair Feko |
-| [**Circuit Match Designer**](https://takumasendeke.github.io/#/engineer/project-circuit-match-designer) | Designs quarter-wave, lumped-element and single-stub matching networks, then turns them into microstrip dimensions and real E12/E24 parts. | MATLAB |
-| [**Transmission Line Calculator**](https://takumasendeke.github.io/#/engineer/project-transmission-line-calculator) | Line parameters, impedance, reflection coefficient and VSWR for coaxial, two-wire, parallel-plate and microstrip lines. | MATLAB |
-| [**Two-Ray Radio Coverage Simulator**](https://takumasendeke.github.io/#/engineer/project-two-ray-coverage) | Adds the direct ray to the one reflected off lossy, sloping ground, for both polarisations, and draws the coverage as a heatmap. | Python |
+| [**371 MHz Yagi–Uda antenna**](https://takumasendeke.github.io/projects/yagi-array/) | Five-element directional antenna, modelled first as ideal wires and then with its hardboard boom, and retuned to bring the simulated S11 minimum to about −22 dB within 2 MHz of the target. | Altair Feko |
+| [**Circuit Match Designer**](https://takumasendeke.github.io/projects/circuit-match-designer/) | Designs quarter-wave, lumped-element and single-stub matching networks, then turns them into microstrip dimensions and real E12/E24 parts. | MATLAB |
+| [**Transmission Line Calculator**](https://takumasendeke.github.io/projects/transmission-line-calculator/) | Line parameters, impedance, reflection coefficient and VSWR for coaxial, two-wire, parallel-plate and microstrip lines. | MATLAB |
+| [**Two-Ray Radio Coverage Simulator**](https://takumasendeke.github.io/projects/two-ray-coverage/) | Adds the direct ray to the one reflected off lossy, sloping ground, for both polarisations, and draws the coverage as a heatmap. | Python |
 
 How each one works, step by step, is on [my site](https://takumasendeke.github.io/).
 
